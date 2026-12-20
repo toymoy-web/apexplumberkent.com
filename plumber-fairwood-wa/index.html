@@ -14,7 +14,7 @@
 <link href="/favicon.ico" rel="icon" sizes="any"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&amp;family=Karla:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
@@ -143,6 +143,16 @@
  ]
 }
 </script>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="batch9-layout-readback">@media(max-width:600px){main #body-dispatch{margin-inline:18px;max-inline-size:calc(100% - 36px);box-sizing:border-box}}</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -222,6 +232,8 @@
 <div><h2>If You Have A Burst Pipe Or Active Leak</h2><p>Our emergency line covers all of Fairwood around the clock, every day of the year.</p></div>
 <a class="btn" href="tel:+12532755116">☎ Call (253) 275-5116</a>
 </div></div>
+
+
 <section class="sec soft"><div class="wrap">
 <div class="kick">Safety First</div><h2 class="h2-sub">Before We Arrive</h2>
 <div class="boxgrid">
@@ -242,6 +254,7 @@
 </div>
 <div class="sign"><h3>Response Time</h3><p>Emergency dispatch runs 24/7 in Fairwood. Standard calls get a same-day window on most requests placed before early afternoon.</p></div>
 </div>
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+12532755116">Call (253) 275-5116</a></section>
 <div class="kick kick-spaced">Local Knowledge</div><h2 class="h2-sub">An Unincorporated Plateau Community Beside Kent And Renton</h2>
 <div class="prose">
 <p>Fairwood is a census-designated place in King County with 19,396 residents at the 2020 census. It is unincorporated, which means it is not part of any city. Voters rejected incorporation in 2006 and 2009 and turned down annexation to Renton in 2010.</p><p>The community sits on a plateau between the Cedar River bluffs and the Kent Valley, close to State Route 167, with Renton to the north and west. It shares ZIP code 98058 with Renton and the neighboring Maple Heights-Lake Desire area. That is why a Fairwood home can carry a Renton mailing address even though it is not inside the City of Renton.</p><p>Outdoor space is a big part of the area. Petrovitsky Park covers 88 acres, the Soos Creek Trail and Park follows a creek corridor, and Fairwood Golf and Country Club has an 18-hole course. Many homes sit on streets close to these green areas, where drainage and groundwater after heavy rain are worth a plumber's attention.</p><p>Because there is no city utility, water and sewer come from special districts. The Soos Creek Water and Sewer District serves Kent, Covington, Maple Valley, Renton and parts of unincorporated southeast King County, and other districts serve other addresses. Service areas follow addresses and not community names, so check your bill or ask the district.</p>
@@ -292,11 +305,13 @@
 <p>A technician can be at your Fairwood property today.</p>
 <a class="btn" href="tel:+12532755116">☎ (253) 275-5116</a>
 <ul>
-<li>clear answers on arrival</li><li>State-registered &amp;</li><li>Same-day service</li><li>Serving Fairwood and King County</li>
+<li>clear answers on arrival</li><li>Same-day service</li><li>Serving Fairwood and King County</li>
 </ul>
 <div class="mini"><b>Local note:</b> Fairwood is unincorporated and often has a Renton mailing address. Call with your street address and we will confirm coverage.</div>
 <a class="sidelink" href="/sump-pump-installation-repair/">Sump pump repair →</a>
 </aside>
+
+
 </div></section>
 <div class="ctaband"><div class="wrap">
 <h2>Plumbing Problem In Fairwood?</h2>

@@ -14,7 +14,7 @@
 <link href="/favicon.ico" rel="icon" sizes="any"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&amp;family=Karla:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
@@ -111,6 +111,16 @@
  ]
 }
 </script>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="batch9-layout-readback">@media(max-width:600px){main #body-dispatch{margin-inline:18px;max-inline-size:calc(100% - 36px);box-sizing:border-box}}</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -193,12 +203,15 @@
 <div class="sign"><h3>Then Call</h3><p>Call (253) 275-5116, describe what is happening and give your Lake Meridian street address so we can talk through the next step.</p></div>
 </div>
 </div></section>
+
+
 <section class="sec"><div class="wrap twocol">
 <article>
 <div class="kick">Local Knowledge</div><h2 class="h2-sub">About The Lake Meridian Area</h2>
 <div class="prose">
 <p>Lake Meridian is an urban lake on Kent's East Hill, just off Kent-Kangley Road and surrounded by homes. The City of Kent's neighborhood council map lists an active Lake Meridian council and a separate Lake Meridian Ridge council, which shows the name is in real local use.</p><p>Lake Meridian Park sits on the lake, and a Wikipedia entry lists a swimming beach, fishing, a boat launch, a covered shelter, a playfield and restrooms, though that detail is flagged there as needing a citation. A 2006 Seattle Times profile of East Hill gave the park's address as 14800 Southeast 272nd Street. The same entry says it is one of the few lakes in King County that allow motorized boating.</p><p>The lake is fed mainly by springs at its west end and drains at the east end into a small stream that connects to Little Soos Creek and then the Green River. Lake Meridian is part of East Hill, so it overlaps our East Hill page. This page focuses on the homes and streets near the lake and the park.</p>
 </div>
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+12532755116">Call (253) 275-5116</a></section>
 <div class="kick kick-spaced">Housing And Access</div><h2 class="h2-sub">Homes Around The Lake</h2>
 <div class="boxgrid">
 <div class="sign"><h3>Lakeside And Nearby Homes</h3><p>The 2006 East Hill profile mentioned lakefront estates along with more modest homes. We look at the real plumbing in each house and do not generalize.</p></div>
@@ -243,6 +256,8 @@
 <div class="mini"><b>Local note:</b> Lake Meridian is part of East Hill. Give us your street address when you call.</div>
 <a class="sidelink" href="/sump-pump-installation-repair/">Sump pump repair →</a>
 </aside>
+
+
 </div></section>
 <div class="ctaband"><div class="wrap">
 <h2>Plumbing Problem In Lake Meridian?</h2>

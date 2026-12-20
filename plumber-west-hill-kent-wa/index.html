@@ -14,7 +14,7 @@
 <link href="/favicon.ico" rel="icon" sizes="any"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&amp;family=Karla:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
@@ -111,6 +111,16 @@
  ]
 }
 </script>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="batch9-layout-readback">@media(max-width:600px){main #body-dispatch{margin-inline:18px;max-inline-size:calc(100% - 36px);box-sizing:border-box}}</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -193,12 +203,15 @@
 <div class="sign"><h3>Then Call</h3><p>Call (253) 275-5116, describe what is happening and give your West Hill street address so we can talk through the next step.</p></div>
 </div>
 </div></section>
+
+
 <section class="sec"><div class="wrap twocol">
 <article>
 <div class="kick">Local Knowledge</div><h2 class="h2-sub">Where West Hill Sits In Kent</h2>
 <div class="prose">
 <p>West Hill is a commonly used name for Kent's western neighborhoods near Interstate 5. The City of Kent's 2011 Midway Subarea Plan describes the Midway area along Pacific Highway South, also State Route 99, as the commercial spine for Kent's West Hill residents. We do not claim an exact boundary for West Hill, because the city does not publish one as a single line.</p><p>Residents organize around the name. The City of Kent's neighborhood council map lists two active groups, Neighbors of West Hill and West Hill Cambridge. That tells us the name is in real local use and that these are established residential pockets inside the larger area.</p><p>West Hill is also where Kent meets its neighbors to the west. Des Moines and SeaTac both have their own pages on this site, and many West Hill addresses are a short drive from either. The Midway plan was written to prepare the corridor for future growth around transit, which is one reason this area mixes housing with commercial uses.</p>
 </div>
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+12532755116">Call (253) 275-5116</a></section>
 <div class="kick kick-spaced">Housing And Access</div><h2 class="h2-sub">A Mixed Residential And Commercial Area</h2>
 <div class="boxgrid">
 <div class="sign"><h3>Single-Family Streets</h3><p>West Hill includes established residential blocks. We inspect the actual water heater, fixtures and drains and do not assume anything from the date of the house.</p></div>
@@ -243,6 +256,8 @@
 <div class="mini"><b>Local note:</b> West Hill mixes homes, apartments and shops, so tell us which you have when you call.</div>
 <a class="sidelink" href="/commercial-plumbing/">Commercial plumbing →</a>
 </aside>
+
+
 </div></section>
 <div class="ctaband"><div class="wrap">
 <h2>Plumbing Problem In West Hill?</h2>
