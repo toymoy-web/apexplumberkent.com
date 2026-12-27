@@ -328,3 +328,12 @@ footer .wrap a{overflow-wrap:anywhere}
 .footer-social h3{margin:0 8px 0 0;font-size:15px;flex-basis:100%}
 .footer-social a{display:inline-flex;align-items:center;min-height:44px;padding:0 4px;font-weight:600}
 @media(min-width:700px){.footer-social h3{flex-basis:auto}}
+
+/* local resources */
+.resbox{margin:28px 0}
+.resbox .resgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:12px 0 6px}
+.resbox .res{border:1px solid rgba(127,127,127,.28);border-radius:12px;padding:14px 16px;background:rgba(127,127,127,.06)}
+.resbox .res h3{font-size:1.02rem;margin:0 0 4px}
+.resbox .res p{font-size:.95rem;line-height:1.55;margin:0}
+.resbox .resnote{font-size:.9rem;opacity:.85}
+@media(max-width:768px){.resbox .resgrid{grid-template-columns:1fr}}
